@@ -9,8 +9,15 @@
 // ***********************************************
 //
 //
-// -- This is a parent command --
-// Cypress.Commands.add('login', (email, password) => { ... })
+Cypress.Commands.add('login', () => {
+    cy.visit('http://localhost:3000/login.html');
+    cy.get('#email').type('admin@biblioteca.com');
+    cy.get('#password').type('admin123');
+    cy.get('#login-btn').click();
+    cy.url().should('include', 'admin-dashboard.html');
+    cy.wait(3000)
+    cy.get('.modal-footer > .btn').click()
+});
 //
 //
 // -- This is a child command --
