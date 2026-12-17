@@ -2,7 +2,7 @@
 
 Funcionalidade: Cadastro de livros
 
-  @skip
+  @positivo
   Cenario: Cadastrar livro preenchendo apenas campos obrigatórios
     Dado que estou na pagina de Adminstrador de livros
     Quando preencho o título, autor e categoria
